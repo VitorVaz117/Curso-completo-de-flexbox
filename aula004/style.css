@@ -1,0 +1,34 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.container{
+    width: 100%;
+    height: 300px;
+    background-color: blue;
+    display: flex; /*uma div do lado da outra*/
+    gap: 10px;
+}
+
+.box{
+    height: 100%; /*100% da largura do elemento pai*/
+
+}
+
+.box1{
+    background-color: red;
+    flex-grow: 1; /*mesma largura para todas as divs*/
+}
+
+.box2{
+    background-color: rgb(255, 255, 4);
+    flex-grow: 2; /*Duas vezes a largura da box 1*/
+}
+
+.box3{
+    background-color: green;
+    flex-grow: 3; /*Duas vezes a largura da box 3*/
+}
+

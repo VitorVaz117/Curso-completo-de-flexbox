@@ -1,0 +1,19 @@
+.container{
+    width: 600px;
+    height: 400px;
+    background-color: blueviolet;
+    display: flex;
+    align-items: flex-end;
+}
+
+.box{
+    width: 100px;
+    height: 100px;
+    background-color: beige;
+    margin: 10px;
+    /*alinhar o texto dentro das divs*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+

@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Passion+One:wght@400;700;900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&family=Sriracha&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+body{
+    background-color: rgb(188, 185, 185);
+    display: flex;
+    /*alinha horizontal*/
+    justify-content: center;
+    /*alinha vertical*/ 
+    align-items: center;
+    height: 100vw;
+}
+
+.menu{
+    width: 350px;
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px 40px;
+    box-shadow: 1px 1px 13px black;
+}
+
+.logo{
+    display: flex;
+    justify-content: center;
+    height: 190px;
+    align-items: center;
+    background: linear-gradient(152deg, rgba(9, 9, 121, 1) 0%, rgba(0, 212, 255, 1) 99%);
+    margin-top: 15px;
+    margin-bottom: 10px;
+    border-radius: 20px;
+}
+
+.logo img{
+    width: 150px;
+}
+
+.config input{
+    border: none;
+    border-bottom: 1px solid grey;
+    width: 100%; /*largura 100% do pai*/
+    padding: 10px 5px;
+}
+
+.senha{
+    margin-top: 30px;
+}
+
+.botao{
+    margin-top: 60px;
+    padding: 12px;
+    text-align: center;
+    text-transform: uppercase;
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+    background: #090979;
+    background: linear-gradient(152deg, rgba(9, 9, 121, 1) 0%, rgba(0, 212, 255, 1) 99%);
+}
+
+.cadastro{
+    font-size: 12px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+span{
+    font-weight: bold;
+}
+

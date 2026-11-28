@@ -1,0 +1,42 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.container{
+    width: 100%;
+    height: 300px;
+    background-color: rgb(134, 0, 60);
+    display: flex; /*uma div do lado da outra*/
+    gap: 10px;
+}
+
+.box{
+    height: 100%; /*100% da largura do elemento pai*/
+    transition: 1s; /*vai retrair lentamente*/
+}
+
+.box1{
+    background-image: url(./assets/01.jpg);
+    flex-grow: 1; /*faz um item flexível crescer e ocupar proporcionalmente o espaço livre disponível dentro do conteiner */
+    background-size: cover; /*a imagem vai cobrir a div*/
+}
+
+.box2{
+    background-image: url(./assets/02.jpg);
+    flex-grow: 1;
+    background-size: cover; /*a imagem vai cobrir a div*/
+}
+
+.box3{
+    background-image: url(./assets/03.jpg);
+    flex-grow: 1;
+    background-size: cover; /*a imagem vai cobrir a div*/
+}
+
+.box:hover{
+    flex-grow: 3; /*flex-grow de 1 vai para 3 o que aumenta o tamanho da imagem*/
+    transition: 1s;
+}
+

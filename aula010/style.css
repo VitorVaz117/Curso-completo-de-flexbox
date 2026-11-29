@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Passion+One:wght@400;700;900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&family=Sriracha&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+body{
+    background-color: #f2f5f9;
+    display: flex;
+    justify-content: center;
+    align-items: center; /*para funcionar tem que atribuir uma altura ao body*/
+    height: 100vw; /*altura de 100% o tamanho da tela*/
+}
+
+.container{
+    width: 250px;
+    background-color: white;
+    border-radius: 20px;
+    padding: 15px;
+}
+
+.elementos{
+    width: 100%; /*largura de 100% do elemento pai (container)*/
+    height: 100%;
+}
+
+.pessoa{
+    width: 100%; /*largura de 100% do elemento pai*/
+    display: flex;
+    /*justify-content: center; não funciona com flex-direction: column;*/
+    flex-direction: column;
+    align-items: center;
+}
+
+.img{
+    background-image: url('img/foto\ perfil.jpg');
+    width: 75px;
+    height: 75px;
+    background-size: cover; /*imagem se ajusta ao tamanho disponivel*/
+    border-radius: 50%; /*arredonda a imagem*/
+    border: 2px solid #25375f;
+}
+
+.pessoa h2{
+    margin-top: 10px;
+    font-size: 12px;
+}
+
+.pessoa p{
+    margin-top: 3px;
+    font-size: 10px;
+}
+
+.social{
+    width: 100%;/*largura de 100% do elemento pai (elementos)*/
+    margin-top: 20px;
+}
+
+.botoes{
+    width: 100%;/*largura de 100% do elemento pai*/
+    display: flex;
+    justify-content: space-evenly;
+    padding: 0px 30px;
+    border-radius: 5px;
+}
+
+.botoes i{
+    background-color: white;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.botoes i:hover{
+    background-color: #25375f;
+    color: white;
+    
+}

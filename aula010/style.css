@@ -9,7 +9,7 @@
 }
 
 body{
-    background-color: #f2f5f9;
+    background-color: #b0b6be;
     display: flex;
     justify-content: center;
     align-items: center; /*para funcionar tem que atribuir uma altura ao body*/
@@ -80,6 +80,5 @@ body{
 
 .botoes i:hover{
     background-color: #25375f;
-    color: white;
-    
+    color: white; 
 }
